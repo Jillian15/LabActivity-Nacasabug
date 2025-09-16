@@ -11,9 +11,7 @@ This program calculates the **Least Common Multiple (LCM)** of two positive inte
 - Input validation (no zero or negative integers)
 - Recursive implementation of `gcd()`
 - Uses the formula:  
-  \[
-  \text{LCM}(x, y) = \frac{x \cdot y}{\text{GCD}(x, y)}
-  \]
+  LCM(x, y) = |x.y|/GCD(x, y)
 
 
 ## 🗼 Problem 2: Tower of Hanoi & Bubble Sort (All-in-One File)
